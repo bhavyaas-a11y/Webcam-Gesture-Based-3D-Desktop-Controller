@@ -1,0 +1,17 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# macOS & Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Models
+models/*.task
