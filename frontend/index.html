@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gesture 3D Controller</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "../node_modules/three/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+<body>
+    <main>
+        <h1>Gesture 3D Controller</h1>
+        <p id="connection">Connecting to Python controller...</p>
+        <p>Gesture: <strong id="gesture">UNKNOWN</strong></p>
+        <p class="help">
+            Point to move · Pinch to grab/release ·
+            Peace sign to rotate · Open palm to reset
+        </p>
+        <div id="scene"></div>
+    </main>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
